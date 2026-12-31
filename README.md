@@ -1,91 +1,144 @@
-Hi, I'm Anisha Gaikwad
+# 👋 Hey there! I'm Anisha Gaikwad
 
-💻 Computer Engineering Student | AI/ML Enthusiast | UI/UX Designer |Web Design 
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Computer+Engineering+Student;AI%2FML+Enthusiast+%F0%9F%A4%96;UI%2FUX+Designer+%F0%9F%8E%A8;Creative+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Digital+Experiences+%E2%9C%A8](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Computer+Engineering+Student;AI%2FML+Enthusiast+%F0%9F%A4%96;UI%2FUX+Designer+%F0%9F%8E%A8;Creative+Developer+%F0%9F%92%BB;Turning+Ideas+Into+Digital+Experiences+%E2%9C%A8)" />
 
-I’m a Computer Engineering student passionate about building user-focused digital solutions by combining creativity with technology. I enjoy working on real-world projects involving Web Development, AI/ML, and UI/UX Design.
+\<p align="center">   \<img src="[https://img.shields.io/badge/Creative-Thinker-9B72CF?style=for-the-badge](https://img.shields.io/badge/Creative-Thinker-9B72CF?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Tech-Enthusiast-5865F2?style=for-the-badge](https://img.shields.io/badge/Tech-Enthusiast-5865F2?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Always-Learning-EC4899?style=for-the-badge](https://img.shields.io/badge/Always-Learning-EC4899?style=for-the-badge)" /> \</p>
 
-I have hands-on experience as a "Social Media Manager", where I managed multiple accounts, created engaging content, and understood real business needs. This experience helps me think like a problem-solver, not just a developer.
+\<p align="center">   \<i>Designing experiences. Developing solutions. Exploring possibilities.\</i> \</p>
 
-------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-🚀 About Me
+## ✨ About Me
 
-🎓 B.Tech Computer Engineering Student
-🎨 Passionate about UI/UX Design & Creative Thinking
-💻 Skilled in Web Development (Frontend + basic Backend)
-🤖 Exploring AI/ML & Data Analytics
-📱 Experience in Social Media Management & Content Creation
-🚀 Interested in building real-world, impactful projects
-🎯 Goal: Work on creative + tech-based roles (AI/UX/Product)
+I'm a Computer Engineering student passionate about combining **creativity, technology, and problem-solving** to build user-focused digital experiences.
 
-------------------------------------------------------------------------------------------------------------------------------------------
+I love exploring the intersection of Web Development, Artificial Intelligence, UI/UX Design, and Data Analytics.
 
- 🛠️ Tech Stack
+Beyond coding, my experience as a **Social Media Manager** has helped me understand audience engagement, branding, content strategy, and real-world business needs.
 
-💻 Programming & Web
+\<details>
+\<summary>🌷 A little more about me — click to explore\</summary>
 
-* HTML, CSS, JavaScript
-* Tailwind CSS
-* React.js
+- 🎓 B.Tech Computer Engineering Student
+- 🎨 UI/UX Designer with a creative mindset
+- 💻 Interested in Frontend & Backend Development
+- 🤖 Exploring Artificial Intelligence & Machine Learning
+- 📱 Experience in Social Media Management
+- 📊 Interested in Data Analytics
+- 🚀 Love turning ideas into practical solutions
+- 🎯 Interested in AI, UX and Product-based roles
 
-⚙️ Backend (Basic)
+\</details>
 
-* Node.js, Express.js
-* PHP, MySQL
+---
 
-📊 Other Skills
+## 💻 Tech Universe
 
-* UI/UX Design
-* Canva
-* Figma
-* Adobe Photoshop 
-* Content Creation & Branding
+### 🌐 Frontend Development
 
-🔧 Tools
+\<p>
+\<img src="[https://skillicons.dev/icons?i=html,css,js,tailwind,react](https://skillicons.dev/icons?i=html,css,js,tailwind,react)" />
+\</p>
 
-* Git & GitHub
-* VS Code
-* Canva, Clipchamp
-* Superbase, SQL
+### ⚙️ Backend & Database
 
-------------------------------------------------------------------------------------------------------------------------------------------
+\<p> \<img src="[https://skillicons.dev/icons?i=nodejs,express,php,mysql,supabase](https://skillicons.dev/icons?i=nodejs,express,php,mysql,supabase)" /> \</p>
 
-🚀 Projects
+### 🎨 Design & Creativity
 
-📅 Timetable Generator
+\<p>
+\<img src="[https://skillicons.dev/icons?i=figma,ps,canva](https://skillicons.dev/icons?i=figma,ps,canva)" />
+\</p>
 
-A web-based system to automatically generate and export timetables.
-Tech: HTML, CSS, JavaScript, Excel Export
+**Other creative skills:** Content Creation • Branding • Social Media Management • Clipchamp
 
-🤖 Dashboard & Chatbot System (Ongoing)
+### 🔧 Development Tools
 
-Working on a system where business owners can send data (text/image) via WhatsApp and generate dashboards.
-Focus: Data extraction, automation, real-world usability
+\<p>
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
 
-------------------------------------------------------------------------------------------------------------------------------------------
+---
 
-📚 Currently Learning
+## 🚀 Featured Projects
 
-* AI/ML Basics
-* java
-* Data Analytics
-* Backend Development
-* Building real-world scalable projects
+\<table> \<tr> \<td width="50%" valign="top">
 
-------------------------------------------------------------------------------------------------------------------------------------------
+### 📅 Timetable Generator
 
-🎯 My Goal
+A web-based application designed to automatically generate and export timetables.
 
-To build meaningful digital products that combine **design, data, and technology** while growing into a creative tech professional.
+**Tech Stack**
 
-------------------------------------------------------------------------------------------------------------------------------------------
+- HTML
+- CSS
+- JavaScript
+- Excel Export
 
-🤝 Let's Connect
+\</td>
+\<td width="50%" valign="top">
 
-* 💼 LinkedIn: https://www.linkedin.com/in/anisha-gaikwad-9719b62b3/?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3Bx1fZ5nQCT42Lh1IeALR9QQ%3D%3D
-* 📧 Email: anishagaik128@gmail.com
+### 🤖 Dashboard & Chatbot System
 
-------------------------------------------------------------------------------------------------------------------------------------------
+An ongoing project exploring automated dashboard generation from business data shared through WhatsApp.
 
-⭐Thanks for visiting my profile!
-Keep Learning • Keep Creating • Keep Growing 🚀
+**Focus Areas**
+
+- Text & Image Data Extraction
+- Automation
+- Dashboard Generation
+- Real-world Usability
+
+\</td> \</tr> \</table>
+
+---
+
+## 🌱 Currently Exploring
+
+\<p> \<img src="[https://img.shields.io/badge/AI%2FML-Learning-8B5CF6?style=flat-square](https://img.shields.io/badge/AI%2FML-Learning-8B5CF6?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Java-Improving-ED8B00?style=flat-square](https://img.shields.io/badge/Java-Improving-ED8B00?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Data_Analytics-Exploring-0EA5E9?style=flat-square](https://img.shields.io/badge/Data_Analytics-Exploring-0EA5E9?style=flat-square)" /> \<img src="[https://img.shields.io/badge/Backend-Developing-10B981?style=flat-square](https://img.shields.io/badge/Backend-Developing-10B981?style=flat-square)" /> \</p>
+
+- Artificial Intelligence & Machine Learning
+- Java and Data Structures & Algorithms
+- Data Analytics
+- Backend Development
+- Scalable and user-focused applications
+
+---
+
+## 📊 My GitHub Journey
+
+\<p align="center"> \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=anishagaikwad12&show_icons=true&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api?username=anishagaikwad12\&show_icons=true\&theme=tokyonight\&hide_border=true\&border_radius=12)" /> \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anishagaikwad12&layout=compact&theme=tokyonight&hide_border=true&border_radius=12](https://github-readme-stats.vercel.app/api/top-langs/?username=anishagaikwad12\&layout=compact\&theme=tokyonight\&hide_border=true\&border_radius=12)" /> \</p>
+
+\<p align="center"> \<img src="[https://streak-stats.demolab.com?user=anishagaikwad12&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=anishagaikwad12\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🎯 My Vision
+
+I want to build meaningful digital products that bring together:
+
+**🎨 Design + 📊 Data + 🤖 Intelligence + 💻 Technology**
+
+My goal is to grow into a creative technology professional who doesn't just write code but understands problems, designs experiences, and develops solutions that make a difference.
+
+---
+
+## 🤝 Let's Connect!
+
+\<p align="center">
+\<a href="[https://www.linkedin.com/in/anisha-gaikwad-9719b62b3/](https://www.linkedin.com/in/anisha-gaikwad-9719b62b3/)">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+\<a href="mailto\:anishagaik128\@gmail.com">
+\<img src="[https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />
+\</a>
+\</p>
+
+\<p align="center">
+\<i>⭐ Thanks for visiting my profile!\</i>\<br/>
+\<b>Keep Learning • Keep Creating • Keep Growing 🚀\</b>
+\</p>
+
+\<p align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" />
+\</p>
